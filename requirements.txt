@@ -1,0 +1,6 @@
+Flask==3.0.3
+flask-cors==4.0.2
+gspread==6.1.2
+google-auth==2.31.0
+schedule==1.2.2
+python-dotenv==1.0.1
